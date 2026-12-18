@@ -1,0 +1,340 @@
+
+==================================================
+            SCENARIO A: NORMAL DINE-IN
+==================================================
+>> Table 5 is Available.
+>> Order ORD1031 created for table 5 (4 guests). Table is now Occupied.
+>> Added 2 x Paneer Tikka
+>> Added 4 x Butter Naan
+>> Added 1 x Veg Biryani
+Order ORD1031  [CREATED]
+Type: Dine-in | Table 05 (4 guests) | Customer: Walk-in | 2026-12-17 11:30
+No   Item                      Qty        Price       Amount
+1    Paneer Tikka                2       Rs.200       Rs.400
+2    Butter Naan                 4        Rs.40       Rs.160
+3    Veg Biryani                 1       Rs.220       Rs.220
+Subtotal: Rs.780
+>> Confirm: OK. Paneer stock 20000 g -> 19700 g.
+>> Kitchen: ORD1031 -> PREPARING
+>> Kitchen: ORD1031 -> READY
+>> Kitchen: ORD1031 -> SERVED
+
+           Spice Route Restaurant
+              Restaurant Bill
+--------------------------------------------
+Order ID: ORD1031
+Table: 05
+Customer: Walk-in
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Paneer Tikka              2           Rs.400
+Butter Naan               4           Rs.160
+Veg Biryani               1           Rs.220
+--------------------------------------------
+Subtotal:                             Rs.780
+  Order above Rs.500 (10%):           -Rs.78
+Discount:                             -Rs.78
+Taxable Amount:                       Rs.702
+GST (5%):                           Rs.35.10
+--------------------------------------------
+GRAND TOTAL:                       Rs.737.10
+--------------------------------------------
+GST rate is a configurable demonstration setting.
+>> Paid by Cash. Receipt RCP20261217-5029
+
+           Spice Route Restaurant
+              PAYMENT RECEIPT
+--------------------------------------------
+Order ID: ORD1031
+Table: 05
+Customer: Walk-in
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Paneer Tikka              2           Rs.400
+Butter Naan               4           Rs.160
+Veg Biryani               1           Rs.220
+--------------------------------------------
+Subtotal:                             Rs.780
+Discount:                             -Rs.78
+Taxable Amount:                       Rs.702
+GST (5%):                           Rs.35.10
+--------------------------------------------
+GRAND TOTAL:                       Rs.737.10
+--------------------------------------------
+Receipt ID: RCP20261217-5029
+Paid: 2026-12-17 11:30 via Cash
+Cash received:                        Rs.800
+Change returned:                    Rs.62.90
+          Thank you! Visit again.
+>> Receipt file saved: data_demo/receipts/RCP20261217-5029.txt
+>> Order is COMPLETED and table 5 is Available.
+
+==================================================
+               SCENARIO B: TAKEAWAY
+==================================================
+>> Takeaway order ORD1031 created (no table needed).
+>> Added 2 x Masala Chai
+>> Added 1 x Veg Spring Rolls
+>> Added 2 x Gulab Jamun
+>> Kitchen: ORD1031 -> PREPARING
+>> Kitchen: ORD1031 -> READY
+
+           Spice Route Restaurant
+              Restaurant Bill
+--------------------------------------------
+Order ID: ORD1031
+Takeaway order
+Customer: Walk-in
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Masala Chai               2            Rs.60
+Veg Spring Rolls          1           Rs.140
+Gulab Jamun               2           Rs.160
+--------------------------------------------
+Subtotal:                             Rs.360
+Discount:                               Rs.0
+Taxable Amount:                       Rs.360
+GST (5%):                              Rs.18
+--------------------------------------------
+GRAND TOTAL:                          Rs.378
+--------------------------------------------
+GST rate is a configurable demonstration setting.
+>> Paid by UPI. Receipt RCP20261217-5029
+
+           Spice Route Restaurant
+              PAYMENT RECEIPT
+--------------------------------------------
+Order ID: ORD1031
+Takeaway order
+Customer: Walk-in
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Masala Chai               2            Rs.60
+Veg Spring Rolls          1           Rs.140
+Gulab Jamun               2           Rs.160
+--------------------------------------------
+Subtotal:                             Rs.360
+Discount:                               Rs.0
+Taxable Amount:                       Rs.360
+GST (5%):                              Rs.18
+--------------------------------------------
+GRAND TOTAL:                          Rs.378
+--------------------------------------------
+Receipt ID: RCP20261217-5029
+Paid: 2026-12-17 11:30 via UPI
+UPI ID: guest@upi
+Transaction: UPI103107024 (simulated)
+          Thank you! Visit again.
+>> Receipt file saved: data_demo/receipts/RCP20261217-5029.txt
+
+==================================================
+         SCENARIO C: PROMOTIONAL DISCOUNT
+==================================================
+>> Customer Sneha Joshi is new (0 visits): the first-order offer applies automatically.
+>> Added 1 x Butter Chicken
+>> Added 2 x Garlic Naan
+>> Kitchen: ORD1031 -> PREPARING
+>> Kitchen: ORD1031 -> READY
+>> Kitchen: ORD1031 -> SERVED
+>> Trying coupon EXPIRED5: coupon is expired or inactive.
+>> Trying coupon WELCOME10: valid.
+
+           Spice Route Restaurant
+              Restaurant Bill
+--------------------------------------------
+Order ID: ORD1031
+Takeaway order
+Customer: Sneha Joshi
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Butter Chicken            1           Rs.320
+Garlic Naan               2           Rs.100
+--------------------------------------------
+Subtotal:                             Rs.420
+  First-order offer (10%):            -Rs.42
+  Coupon WELCOME10:                   -Rs.42
+Discount:                             -Rs.84
+Taxable Amount:                       Rs.336
+GST (5%):                           Rs.16.80
+--------------------------------------------
+GRAND TOTAL:                       Rs.352.80
+--------------------------------------------
+GST rate is a configurable demonstration setting.
+>> Paid by Card. Receipt RCP20261217-5029
+
+           Spice Route Restaurant
+              PAYMENT RECEIPT
+--------------------------------------------
+Order ID: ORD1031
+Takeaway order
+Customer: Sneha Joshi
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Butter Chicken            1           Rs.320
+Garlic Naan               2           Rs.100
+--------------------------------------------
+Subtotal:                             Rs.420
+Discount:                             -Rs.84
+Taxable Amount:                       Rs.336
+GST (5%):                           Rs.16.80
+--------------------------------------------
+GRAND TOTAL:                       Rs.352.80
+--------------------------------------------
+Receipt ID: RCP20261217-5029
+Paid: 2026-12-17 11:30 via Card
+Card: **** **** **** 4242
+Auth code: AUTH507024 (simulated)
+Loyalty points earned: 3
+          Thank you! Visit again.
+>> Receipt file saved: data_demo/receipts/RCP20261217-5029.txt
+>> Changing the coupon on the paid order: Not allowed in the current state (bill is locked).
+
+==================================================
+          SCENARIO D: INVENTORY SHORTAGE
+==================================================
+>> Paneer stock reduced to 200 g (a Paneer Butter Masala needs 150 g).
+>> Kheer has been switched off by the manager.
+>> Attempt 1: two Paneer Butter Masala (needs 300 g).
+[ERROR] Not enough Paneer: need 300 g, only 200 g in stock.
+>> Attempt 2: Kheer (unavailable).
+[ERROR] Kheer is currently unavailable.
+>> Attempt 3: quantity 0 and quantity 100.
+>> Results: Invalid value or input / Invalid value or input.
+>> Attempt 4: one Paneer Butter Masala (allowed).
+>> Added 1 x Paneer Butter Masala
+>> After confirming, paneer left: 50 g.
+
+--------------------------------------------------
+                 LOW-STOCK ALERTS
+--------------------------------------------------
+[WARN ] LOW STOCK: Paneer - 50 g left (minimum 3000 g)
+
+==================================================
+           SCENARIO E: HIGH-VALUE ORDER
+==================================================
+>> Party of 8 at table 8 (capacity 8).
+>> Added 6 x Chicken Biryani
+>> Added 4 x Butter Chicken
+>> Added 12 x Butter Naan
+>> Added 8 x Sweet Lassi
+>> Added 6 x Gulab Jamun
+>> Confirm: OK.
+>> Kitchen: ORD1031 -> PREPARING
+>> Kitchen: ORD1031 -> READY
+>> Kitchen: ORD1031 -> SERVED
+
+           Spice Route Restaurant
+              Restaurant Bill
+--------------------------------------------
+Order ID: ORD1031
+Table: 08
+Customer: Vikram Singh
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Chicken Biryani           6         Rs.1,800
+Butter Chicken            4         Rs.1,280
+Butter Naan              12           Rs.480
+Sweet Lassi               8           Rs.560
+Gulab Jamun               6           Rs.480
+--------------------------------------------
+Subtotal:                           Rs.4,600
+  Order above Rs.1,000 (15%):        -Rs.690
+Discount:                            -Rs.690
+Taxable Amount:                     Rs.3,910
+GST (5%):                          Rs.195.50
+--------------------------------------------
+GRAND TOTAL:                     Rs.4,105.50
+--------------------------------------------
+GST rate is a configurable demonstration setting.
+>> Paid by Card. Receipt RCP20261217-5029
+
+           Spice Route Restaurant
+              PAYMENT RECEIPT
+--------------------------------------------
+Order ID: ORD1031
+Table: 08
+Customer: Vikram Singh
+Date: 2026-12-17 11:30
+
+Item                    Qty           Amount
+--------------------------------------------
+Chicken Biryani           6         Rs.1,800
+Butter Chicken            4         Rs.1,280
+Butter Naan              12           Rs.480
+Sweet Lassi               8           Rs.560
+Gulab Jamun               6           Rs.480
+--------------------------------------------
+Subtotal:                           Rs.4,600
+Discount:                            -Rs.690
+Taxable Amount:                     Rs.3,910
+GST (5%):                          Rs.195.50
+--------------------------------------------
+GRAND TOTAL:                     Rs.4,105.50
+--------------------------------------------
+Receipt ID: RCP20261217-5029
+Paid: 2026-12-17 11:30 via Card
+Card: **** **** **** 4242
+Auth code: AUTH507024 (simulated)
+Loyalty points earned: 41
+          Thank you! Visit again.
+>> Receipt file saved: data_demo/receipts/RCP20261217-5029.txt
+
+==================================================
+          SCENARIO F: ORDER CANCELLATION
+==================================================
+>> Added 3 x Paneer Tikka
+>> Added 2 x Dal Tadka
+>> Paneer: 20000 g before, 19550 g after confirmation.
+>> Cancel: OK. Paneer restored to 20000 g.
+>> Order kept in history with status CANCELLED; table 3 is Available.
+Order    Date             Where      Customer       Items       Amount Status
+ORD1031  2026-12-17 11:30 Table 03   Walk-in            5       Rs.960 CANCELLED
+>> Stock movement log now shows ORDER and RESTORE entries for ORD1031.
+
+==================================================
+              SCENARIO G: ANALYTICS
+==================================================
+>> Today's revenue before: Rs.857.85
+>> Three more orders created, served and paid.
+>> Today's revenue after: Rs.3,623.03
+
+--------------------------------------------------
+               RESTAURANT OVERVIEW
+--------------------------------------------------
+Total orders       : 33
+Completed orders   : 31
+Cancelled orders   : 2
+Pending orders     : 0
+Total revenue               Rs.23,835.57
+Average order value            Rs.768.88
+Customers          : 10
+
+TOP SELLING ITEMS
+Tandoori Roti              ######################## 17
+Gulab Jamun                ################### 14
+Butter Chicken             ################ 12
+Paneer Tikka               ############### 11
+Chicken 65                 ############### 11
+
+LOWEST SELLING ITEMS
+Jeera Rice                 # 1
+Veg Spring Rolls           # 1
+Biryani and Beverage Combo ## 2
+Cold Coffee                #### 3
+Garlic Naan                ####### 5
+>> Daily sales report written to reports/daily_sales_20261217_113024.txt
+>> Popular items CSV written to reports/popular_items_20261217_113024.csv
