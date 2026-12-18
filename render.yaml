@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: restaurantos-pos
+    runtime: python
+    region: singapore
+    plan: free
+    rootDir: restaurant-management-system
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    disk:
+      name: restaurantos-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: RMS_DB
+        value: /var/data/restaurant.sqlite3
+      - key: RMS_ADMIN_PASSWORD
+        sync: false
