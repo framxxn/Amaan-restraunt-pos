@@ -3,7 +3,7 @@ services:
     name: restaurantos-pos
     runtime: python
     region: singapore
-    plan: free
+    plan: starter
     rootDir: restaurant-management-system
     buildCommand: python -m py_compile server.py
     startCommand: python server.py
